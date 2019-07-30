@@ -1,4 +1,4 @@
-# Telegram-Encrypted-Chat-Bot wiki
+# Telegram-Encrypted-Chat-Bot wiki home
 
 Here we will introduce the skills of using this bot.
 
