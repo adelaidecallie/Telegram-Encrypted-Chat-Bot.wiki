@@ -41,6 +41,6 @@ You just need to copy this message content and send it to a group you want to se
 
 The person who sees the information you sent in the group can forward this information directly to the bot, the bot will return the information after decryption, and you will keep a safe distance from the speech in the group.
 
-### 3-step
+### 3 step
 
 If you want to delete all your data in the server, please use the command `/destroy`.
