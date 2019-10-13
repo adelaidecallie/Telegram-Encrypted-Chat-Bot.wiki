@@ -24,10 +24,10 @@ Now, you can send a message to test, then, the bot will return the encrypted mes
 
 | command    | what will this command do?                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| symmetric  | This is an abbreviation for symmetric key encryption, which means that bot encrypts and decrypt your information with the same key. This is mainly to prevent the reviewing organization from recording the previous group chat record as evidence. The encrypted information is displayed as an encrypted string in the group chat. You can set the key expiration time to one day or one hour. After the key expires, no one will know the content of the encrypted message. |
-| asymmetric | This is an abbreviation for asymmetric key encryption, simply put, the bot uses a different key to encrypt and decrypt information. The information after encryption can only be decrypted by one person you choose. Before you encrypt, you need to know the serial number of the person who needs to view the information in the system. You can ask him to give it to you in advance, or find out in the system (if he is also registered).                                 |
+| symmetric  | This is an abbreviation for symmetric key encryption, which means that bot encrypts and decrypt your information with the same key. This is mainly to prevent the reviewing organization from recording the previous group chat record as evidence. The encrypted information is displayed as an encrypted string in the group chat. You can set the key expiration time to one day or one hour. After the key expires, no one will know the content of the encrypted message.|
+| asymmetric | This is an abbreviation for asymmetric key encryption, simply put, the bot uses a different key to encrypt and decrypt information. The information after encryption can only be decrypted by one person you choose. Before you encrypt, you need to know the serial number of the person who needs to view the information in the system. You can ask him to give it to you in advance, or find out in the system (if he is also registered).|
 
-If you want to share information with anyone in the group, but don't want to be rummaged by later people to know what you are talking about at the time, the most convenient is to use the first option `/symmetric`, this option is also the default option.
+If you want to share information with anyone in the group, but don't want to be rummaged by later people to know what you are talking about at the time, the most convenient is to use the first option `/symmetric` , this option is also the default option.
 
 If you don't know who you need to communicate with the group, he may not want to expose himself for security, but you know his serial number through some special channels, you can use this serial number to encrypt the information that only he can view.
 
@@ -43,4 +43,5 @@ The person who sees the information you sent in the group can forward this infor
 
 ### 3 step
 
-If you want to delete all your data in the server, please use the command `/destroy`.
+If you want to delete all your data in the server, please use the command `/destroy` .
+
